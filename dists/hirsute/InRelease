@@ -5,42 +5,42 @@ Origin: Flux
 Label: Flux
 Suite: stable
 Codename: hirsute
-Date: Wed, 18 Nov 2026 15:40:50 UTC
+Date: Sat, 28 Nov 2026 18:47:51 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Flux, Your Gateway to a Decentralized World
 MD5Sum:
- f383fb6bcfc645821dc871fc98fafb95 4207 main/binary-amd64/Packages
- bb5f1c669793b701ef0cffe1f0e3e781 1358 main/binary-amd64/Packages.gz
+ ff5686b32977b520dbc09f4f3deaf2d8 4207 main/binary-amd64/Packages
+ 77ef2384be88bb54428f619d431a58a1 1359 main/binary-amd64/Packages.gz
  84de3aeb45634a1728bd817da047394d 134 main/binary-amd64/Release
  89ed07c532a25b94827f06897fddb7d2 3500 main/binary-arm64/Packages
  4fda0803a94204938ea4bff9fb716db7 1033 main/binary-arm64/Packages.gz
  c635b4185917331289ab6080a688e077 134 main/binary-arm64/Release
 SHA1:
- 7c7c4e654570b78de841b1bee20d7afe2f80a6d4 4207 main/binary-amd64/Packages
- dd84404f571b8aa9b61a69f0c5ccd091dfa47961 1358 main/binary-amd64/Packages.gz
+ b3c04d7083909ffd61a8e80add4f69898f9d175e 4207 main/binary-amd64/Packages
+ d75b8d1ac451ee764853bc7a06ba91b7e270e2ed 1359 main/binary-amd64/Packages.gz
  68fc82c985faca44c7f0b659ba23d69319820477 134 main/binary-amd64/Release
  dd2c1e2a6945faa94470fea61104ebbf9b12fbe8 3500 main/binary-arm64/Packages
  47792f73f3b361f394dd170cfa9e3d6f44085781 1033 main/binary-arm64/Packages.gz
  d149cc553fcc699ca75b593e7b59e44e0f193a06 134 main/binary-arm64/Release
 SHA256:
- 93b12720460af2a05eb97d1db38a0dde610b4fa323329771e22051263e34a5d8 4207 main/binary-amd64/Packages
- dc17cad7e54e30aa24dcfe7c8a85113e8b684c9e47bfa69f1e6b762e9f5e2653 1358 main/binary-amd64/Packages.gz
+ 8aa8992d3a22d615c5cd7d1e317e06d4c955bbcb1a5e8408d290d5789e0ca2d0 4207 main/binary-amd64/Packages
+ c2151b95e9c828159b2f9ee37e8f3ee502c048d911a84982c5f521c281b0e91a 1359 main/binary-amd64/Packages.gz
  323807944071fb3b901791306a7cde4bc0a1a904a8298ac0b54c2bc1ee64b2d2 134 main/binary-amd64/Release
  a8073c25159818930f23a61b9f80fcad1a4df0aabdba11ea373bffc686c40982 3500 main/binary-arm64/Packages
  2a261878815454a80e3914198f46439f707297702880825fe50240143173912b 1033 main/binary-arm64/Packages.gz
  4dcf23d3564523921ddd3cc3cb24b46bbcf12019238212edc7059ef316e7ca88 134 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEET3/rvxvd0jl9q+LPS2nKJ6mGJl0FAmr9xwIACgkQS2nKJ6mG
-Jl1+4Qv/dJTES0sf8qaDDN6aEROjweQjwcynw8WI+17zltInpfaVKrtxHhYKnlCv
-nB8f2CnRqq5WKjgAFDE1ypChvvHOGBBPI0SdPdEXiCuZ0eBra40xekkTBEOFNUww
-DfYYW1PSrosoHS2ZR9+UZj4+SXm6tmccJ8EUO7C8kHlKkJaOtnSPNMx7mTG4QtmB
-9/VkXmODHUPvDKSO1IkqqjtQKiLYo/fFPlgYESg2X3ltq4mSGboyAJalb3VqbvAU
-1Hf2z2kFg2Zl+yjWkiDfc+EGRHc3f9aHLPzZDsx5q9u4HgMETbs38nnvsJwwZugY
-QADEqLfQ34UINdhS7smFusExtFNsKbTRRNWm0ChqYfpMYc39uni8fTKs1O5Wo/Jn
-pi6YkHn5ZjPZrbg7RFa7Vp4XOWie6gN4elilWFcN2tKLPPsuV6GfpXC2GBsvrqh4
-Ujy+JEl1VVVqxD3bWoV11NXV785YEvV0X20zw59xdSpQI0U2VLy70JzJCzaHC4lp
-RyGrIcnz
-=sGHn
+iQGzBAEBCgAdFiEET3/rvxvd0jl9q+LPS2nKJ6mGJl0FAmsLIdcACgkQS2nKJ6mG
+Jl0OxAwAuZPBtAuttPA63Ty5oaOaRf/ufnZvV386SBFYy9SPbO1n+Yi1my88ey4j
+E3cral7Hd3EllcIRUxg+2GC9Kbd1U8bfVNwOpMdqtkGfDqZM7JPQhcPTHh5OaDDh
+pF0YTcG4HoFtUMRK9Z8vBENeHzgWxTDOS9ljmfL0ALbRKZXQMH3+Tq1KZpiVnt3+
+Epn1vioeEx1YnOw2Q6wLAO9bMDgM4KZE894C8FScX7AB81SCjLsOsW18ilLQHl6e
+THzq2uZm+7/hK9EXDBg+1LPF+5/A5LONzp/R8cTDjYmyr075nHWPwDUMC1pzxqzI
+XbQAAkSRpRNCYp3l2gE7zRtxmPNcbxV40XqpUp754s0fdFRAWLLeNmVc/ZpMLpZc
+llSrcxDFCmgu4y5jNa1nfk5U950tr3pdcRE8s1dwCwKxZlHd9w0GiSam6mAAZqTQ
+48qo4+a5Z59FuGxNYiXe38iYP02hzYF5xfDl/CX9sKsPvUWr3OZGGSXX8NbbHe1a
+DbkSYUH+
+=aUsl
 -----END PGP SIGNATURE-----
